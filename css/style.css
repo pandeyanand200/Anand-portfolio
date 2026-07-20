@@ -9,10 +9,10 @@
 /* ---- CSS Custom Properties (Design Tokens) ---- */
 :root {
   /* Colors — Dark Mode (Default) */
-  --bg-primary:    #0F172A;
-  --bg-secondary:  #1E293B;
-  --bg-card:       #1E293B;
-  --bg-nav:        rgba(15, 23, 42, 0.95);
+  --bg-primary:    #753675;
+  --bg-secondary:  #6e4265;
+  --bg-card:       #522a57;
+  --bg-nav:        rgba(50, 143, 127, 0.95);
 
   --clr-primary:   #2563EB;
   --clr-primary-h: #1D4ED8;
