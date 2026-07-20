@@ -1,0 +1,267 @@
+/* =============================================
+   ANIMATIONS.CSS — Keyframes & Scroll Reveal
+   ============================================= */
+
+/* ---- Keyframe Definitions ---- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(60px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+  50%       { box-shadow: 0 0 20px 5px rgba(37, 99, 235, 0.25); }
+}
+
+@keyframes ripple {
+  0%   { transform: scale(0); opacity: 0.6; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+@keyframes counterUp {
+  from { opacity: 0; transform: scale(0.5); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes bounceDot {
+  0%, 80%, 100% { transform: scale(0); opacity: 0; }
+  40%           { transform: scale(1); opacity: 1; }
+}
+
+/* ---- Loader ---- */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.page-loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.loader-dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--clr-primary);
+  animation: bounceDot 1.4s infinite ease-in-out;
+}
+
+.loader-dots span:nth-child(1) { animation-delay: 0s; background: var(--clr-primary); }
+.loader-dots span:nth-child(2) { animation-delay: 0.16s; background: var(--clr-secondary); }
+.loader-dots span:nth-child(3) { animation-delay: 0.32s; background: var(--clr-accent); }
+
+/* ---- Scroll Reveal System ---- */
+.reveal {
+  opacity: 0;
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.reveal-up    { transform: translateY(50px); }
+.reveal.reveal-down  { transform: translateY(-30px); }
+.reveal.reveal-left  { transform: translateX(-50px); }
+.reveal.reveal-right { transform: translateX(50px); }
+.reveal.reveal-zoom  { transform: scale(0.85); }
+
+.reveal.active {
+  opacity: 1;
+  transform: none;
+}
+
+/* Staggered children */
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-stagger.active > *:nth-child(1) { opacity: 1; transform: none; transition-delay: 0.05s; }
+.reveal-stagger.active > *:nth-child(2) { opacity: 1; transform: none; transition-delay: 0.15s; }
+.reveal-stagger.active > *:nth-child(3) { opacity: 1; transform: none; transition-delay: 0.25s; }
+.reveal-stagger.active > *:nth-child(4) { opacity: 1; transform: none; transition-delay: 0.35s; }
+.reveal-stagger.active > *:nth-child(5) { opacity: 1; transform: none; transition-delay: 0.45s; }
+.reveal-stagger.active > *:nth-child(6) { opacity: 1; transform: none; transition-delay: 0.55s; }
+
+/* ---- Hero Entry Animations ---- */
+.hero-greeting  { animation: fadeInDown 0.7s ease 0.2s both; }
+.hero-title     { animation: fadeInUp 0.7s ease 0.4s both; }
+.hero-role      { animation: fadeInUp 0.7s ease 0.55s both; }
+.hero-desc      { animation: fadeInUp 0.7s ease 0.7s both; }
+.hero-buttons   { animation: fadeInUp 0.7s ease 0.85s both; }
+.hero-socials   { animation: fadeInUp 0.7s ease 1s both; }
+.hero-img-container { animation: zoomIn 0.8s ease 0.5s both; }
+
+/* ---- Hover Micro-animations ---- */
+.btn {
+  transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1),
+              box-shadow 0.25s ease,
+              background-color 0.25s ease,
+              border-color 0.25s ease;
+}
+
+/* Card hover lift */
+.project-card,
+.service-card,
+.tool-card,
+.contact-info-card,
+.achievement-card {
+  will-change: transform;
+}
+
+/* Social icon spin on hover */
+.social-icon:hover i,
+.contact-social-link:hover i {
+  animation: spin 0.4s ease;
+}
+
+/* Pulsing badge */
+.hero-badge {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Progress bar animated gradient */
+.progress-fill {
+  background-size: 200% auto;
+  background-image: linear-gradient(90deg,
+    var(--clr-primary) 0%,
+    var(--clr-secondary) 50%,
+    var(--clr-primary) 100%
+  );
+  animation: shimmer 3s linear infinite;
+}
+
+/* Navbar link hover underline */
+.nav-links a::after {
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Ripple effect on primary buttons */
+.btn-primary {
+  overflow: hidden;
+}
+
+.btn-primary .ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+}
+
+/* Achievement number counter animation */
+.achievement-number.animated {
+  animation: counterUp 0.5s cubic-bezier(0.34,1.56,0.64,1);
+}
+
+/* Page-hero gradient text animation */
+.page-hero h1 {
+  animation: fadeInDown 0.7s ease 0.1s both;
+}
+.page-hero p {
+  animation: fadeInUp 0.6s ease 0.3s both;
+}
+
+/* Section title entry */
+.section-title,
+.section-subtitle {
+  opacity: 0;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  transform: translateY(20px);
+}
+
+.section-title.active,
+.section-subtitle.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Timeline items stagger */
+.timeline-item {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.timeline-item.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Floating particles (decorative) */
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.15;
+  animation: float var(--dur, 6s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  pointer-events: none;
+}

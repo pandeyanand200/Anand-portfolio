@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about Anand — his story, education, work experience, and achievements as a full stack developer." />
+  <title>About Me | Anand's Portfolio</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader">
+    <div class="loader-dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="Anand Logo" />
+        <span class="nav-logo-text">An<span>and</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle Theme"><i class="fa-solid fa-sun"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html" class="active">👤 About</a>
+    <a href="skills.html">⚡ Skills</a>
+    <a href="projects.html">🗂️ Projects</a>
+    <a href="services.html">🛠️ Services</a>
+    <a href="contact.html">📬 Contact</a>
+  </div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-angle-right"></i>
+        <span>About</span>
+      </div>
+      <h1>About <span class="text-gradient">Me</span></h1>
+      <p>My journey, education, experience &amp; achievements</p>
+    </div>
+  </div>
+
+  <!-- ===== MY STORY ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Image -->
+        <div class="about-img-wrap reveal reveal-left">
+          <img src="images/profile.png" alt="Anand" class="about-img" />
+          <div class="about-img-accent"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content reveal reveal-right">
+          <p style="color:var(--clr-secondary);font-weight:600;margin-bottom:0.5rem;">MY STORY</p>
+          <h2>Crafting Digital <span class="text-gradient">Experiences</span></h2>
+
+          <p>
+            Hi! I'm <strong>Anand</strong>, a passionate Full Stack Developer with a love for building 
+            clean, fast, and user-friendly web applications. I started my journey with pure curiosity 
+            and have since grown into a developer who cares deeply about both the technical and visual 
+            aspects of the web.
+          </p>
+          <p>
+            My expertise spans from crafting pixel-perfect front-end interfaces with HTML, CSS, and 
+            JavaScript to building robust back-end APIs using Node.js and Python. I enjoy turning 
+            complex problems into simple, beautiful designs.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="about-info-item">
+              <span>Name</span>
+              <strong>Anand</strong>
+            </div>
+            <div class="about-info-item">
+              <span>Location</span>
+              <strong>India</strong>
+            </div>
+            <div class="about-info-item">
+              <span>Email</span>
+              <strong>anand@example.com</strong>
+            </div>
+            <div class="about-info-item">
+              <span>Phone</span>
+              <strong>+91 98765 43210</strong>
+            </div>
+            <div class="about-info-item">
+              <span>Experience</span>
+              <strong>2+ Years</strong>
+            </div>
+            <div class="about-info-item">
+              <span>Availability</span>
+              <strong style="color:var(--clr-success);">✓ Open to work</strong>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+            <a href="assets/full_stack_resume.pdf" download class="btn btn-primary" id="about-download-btn">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+            <a href="contact.html" class="btn btn-outline" id="about-contact-btn">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section" style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;">
+
+        <!-- Education -->
+        <div>
+          <p style="color:var(--clr-secondary);font-weight:600;margin-bottom:0.5rem;" class="reveal reveal-up">EDUCATION</p>
+          <h2 class="reveal reveal-up" style="font-family:var(--font-heading);font-size:1.8rem;font-weight:700;margin-bottom:2rem;" data-delay="0.1">
+            Academic <span class="text-gradient">Background</span>
+          </h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">2021 – 2025</div>
+              <div class="timeline-title">Bachelor of Computer Science</div>
+              <div class="timeline-org">State University of Technology</div>
+              <div class="timeline-desc">Focused on software engineering, data structures, algorithms, web development, and database management. CGPA: 8.5/10</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2019 – 2021</div>
+              <div class="timeline-title">Higher Secondary (12th Grade)</div>
+              <div class="timeline-org">City Central School</div>
+              <div class="timeline-desc">Science stream with Computer Science. Percentage: 92%. District topper in Computer Science subject.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2017 – 2019</div>
+              <div class="timeline-title">Secondary (10th Grade)</div>
+              <div class="timeline-org">City Central School</div>
+              <div class="timeline-desc">CBSE Board. Percentage: 95%. Received merit scholarship for outstanding academic performance.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div>
+          <p style="color:var(--clr-accent);font-weight:600;margin-bottom:0.5rem;" class="reveal reveal-up">EXPERIENCE</p>
+          <h2 class="reveal reveal-up" style="font-family:var(--font-heading);font-size:1.8rem;font-weight:700;margin-bottom:2rem;" data-delay="0.1">
+            Work <span class="text-gradient">Experience</span>
+          </h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">Jun 2024 – Present</div>
+              <div class="timeline-title">Junior Frontend Developer</div>
+              <div class="timeline-org" style="color:var(--clr-secondary);">TechStartup Pvt. Ltd.</div>
+              <div class="timeline-desc">Building responsive React-based dashboards, collaborating with designers, and optimizing web performance for 50K+ monthly users.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Jan 2024 – May 2024</div>
+              <div class="timeline-title">Web Development Intern</div>
+              <div class="timeline-org" style="color:var(--clr-secondary);">Digital Agency Co.</div>
+              <div class="timeline-desc">Developed 8+ client landing pages using HTML/CSS/JS. Improved page speed scores by 40% through optimization techniques.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">2022 – 2023</div>
+              <div class="timeline-title">Freelance Web Developer</div>
+              <div class="timeline-org" style="color:var(--clr-secondary);">Self-Employed</div>
+              <div class="timeline-desc">Completed 15+ freelance projects including e-commerce sites, portfolios, and landing pages for local businesses.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section class="section">
+    <div class="container">
+      <p class="section-subtitle reveal reveal-up">My Numbers</p>
+      <h2 class="section-title reveal reveal-up" data-delay="0.1">Key <span class="text-gradient">Achievements</span></h2>
+      <div class="divider reveal reveal-zoom" data-delay="0.2"></div>
+
+      <div class="achievements-grid" style="margin-top:1rem;">
+        <div class="achievement-card reveal reveal-up" data-delay="0.1">
+          <div class="achievement-number" data-count="20" data-suffix="+">0+</div>
+          <div class="achievement-label">Projects Completed</div>
+        </div>
+        <div class="achievement-card reveal reveal-up" data-delay="0.2">
+          <div class="achievement-number" data-count="15" data-suffix="+">0+</div>
+          <div class="achievement-label">Happy Clients</div>
+        </div>
+        <div class="achievement-card reveal reveal-up" data-delay="0.3">
+          <div class="achievement-number" data-count="2" data-suffix="+">0+</div>
+          <div class="achievement-label">Years Experience</div>
+        </div>
+        <div class="achievement-card reveal reveal-up" data-delay="0.4">
+          <div class="achievement-number" data-count="5" data-suffix="">0</div>
+          <div class="achievement-label">Certifications</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:1rem;">
+            <img src="images/logo.png" alt="Logo" />
+            <span class="nav-logo-text">An<span>and</span></span>
+          </a>
+          <p>A passionate developer building modern, responsive, and beautiful web experiences.</p>
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About</a></li>
+            <li><a href="skills.html"><i class="fa-solid fa-chevron-right"></i> Skills</a></li>
+            <li><a href="projects.html"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Web Development</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Landing Pages</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Portfolio Sites</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Responsive Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><span>anand@example.com</span></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span>+91 98765 43210</span></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>India</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 <a href="index.html">Anand</a>. All rights reserved.</p>
+        <p>Made with <span style="color:var(--clr-error);">❤</span> using HTML, CSS &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/theme.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
